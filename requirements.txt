@@ -1,6 +1,4 @@
 numpy
-pickle
-sentense_transformers
+sentence-transformers
 streamlit
-os
-Groq
+groq
