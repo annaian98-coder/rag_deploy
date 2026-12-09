@@ -46,7 +46,7 @@ def rag_answer(query, chunk_texts, chunk_embeddings, model, client, top_k=3):
 - 한국어로 답하세요"""
 
     response = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
         messages=[
             {"role": "system", "content": system_prompt},
             {"role": "user",   "content": query},
